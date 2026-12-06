@@ -1,0 +1,6 @@
+{
+  "name": "Local Ambulance Haryana",
+  "description": "Emergency Ambulance Service, Just One Click Away. Fast, reliable ambulance booking and driver partner platform across Haryana.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
